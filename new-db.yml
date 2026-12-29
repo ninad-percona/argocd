@@ -1,0 +1,11 @@
+apiVersion: postgresql.cnpg.io/v1
+kind: Database
+metadata:
+  name: pgbench
+spec:
+  name: pgbench
+  owner: app
+  ensure: present
+  databaseReclaimPolicy: retain
+  cluster:
+    name: pg-lab
